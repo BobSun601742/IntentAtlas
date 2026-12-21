@@ -1,0 +1,27 @@
+# Python environments
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Test and analysis output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local secrets
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Project-local state; use explicit exports for review.
+.intentatlas/
